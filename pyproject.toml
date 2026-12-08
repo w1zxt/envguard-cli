@@ -1,0 +1,9 @@
+[project]
+name = "envguard-cli"
+version = "0.1.0"
+description = "Safely compare .env variable names"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
